@@ -1,0 +1,82 @@
+export const PHASES = [
+  {
+    id: 'planning',
+    number: 1,
+    name: '企画・構想',
+    icon: 'lightbulb',
+    description: 'コンセプト設計、ターゲット読者、章立て構成',
+    path: '/planning',
+    color: '#f59e0b',
+  },
+  {
+    id: 'writing',
+    number: 2,
+    name: '執筆',
+    icon: 'penTool',
+    description: '章ごとの執筆、文字数トラッキング',
+    path: '/writing',
+    color: '#3b82f6',
+  },
+  {
+    id: 'editing',
+    number: 3,
+    name: '編集・校正',
+    icon: 'edit',
+    description: '校正チェック、文体分析、読みやすさ改善',
+    path: '/editing',
+    color: '#8b5cf6',
+  },
+  {
+    id: 'design',
+    number: 4,
+    name: 'デザイン・組版',
+    icon: 'palette',
+    description: '表紙デザイン、レイアウト設計',
+    path: '/design',
+    color: '#ec4899',
+  },
+  {
+    id: 'publishing',
+    number: 5,
+    name: '出版手続き',
+    icon: 'bookOpen',
+    description: 'ISBN取得、出版社選定、各種申請',
+    path: '/publishing',
+    color: '#10b981',
+  },
+  {
+    id: 'marketing',
+    number: 6,
+    name: 'マーケティング',
+    icon: 'megaphone',
+    description: '宣伝戦略、SNS展開、販売促進',
+    path: '/marketing',
+    color: '#f43f5e',
+  },
+];
+
+export const DEFAULT_BOOK_DATA = {
+  id: '',
+  title: '',
+  subtitle: '',
+  genre: 'ビジネス小説',
+  pageCount: '',
+  theme: '',
+  synopsis: '',
+  targetAudiences: [],
+  chapters: [],
+  phaseProgress: {},
+  activities: [],
+  createdAt: '',
+  updatedAt: '',
+};
+
+export const STORAGE_KEYS = {
+  BOOKS: 'publishnavi_books',
+  ACTIVE_BOOK_ID: 'publishnavi_active_book_id',
+  THEME: 'publishnavi_theme',
+  // Legacy keys (kept for migration)
+  BOOK_DATA: 'publishnavi_book_data',
+  PHASE_PROGRESS: 'publishnavi_phase_progress',
+  ACTIVITIES: 'publishnavi_activities',
+};
