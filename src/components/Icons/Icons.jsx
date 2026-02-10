@@ -308,6 +308,14 @@ export function IconSave({ size, className }) {
     );
 }
 
+export function IconZap({ size, className }) {
+    return (
+        <Icon size={size} className={className}>
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+        </Icon>
+    );
+}
+
 // Map icon names to components for dynamic rendering
 const ICON_MAP = {
     lightbulb: IconLightbulb,
@@ -338,6 +346,7 @@ const ICON_MAP = {
     grid: IconGrid,
     check: IconCheck,
     save: IconSave,
+    zap: IconZap,
 };
 
 export function DynamicIcon({ name, size, className }) {

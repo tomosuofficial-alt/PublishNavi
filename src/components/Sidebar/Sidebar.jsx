@@ -14,11 +14,11 @@ export default function Sidebar({ isOpen, onClose, bookId }) {
                 {/* Brand */}
                 <div className="sidebar__brand">
                     <div className="sidebar__logo">
-                        <IconBook size={22} />
+                        <IconBook size={24} />
                     </div>
                     <div className="sidebar__brand-text">
-                        <span className="sidebar__brand-name">出版ナビ</span>
-                        <span className="sidebar__brand-sub">PUBLISHNAVI</span>
+                        <span className="sidebar__brand-name">PublishNavi</span>
+                        <span className="sidebar__brand-sub">Writer's Studio</span>
                     </div>
                 </div>
 
